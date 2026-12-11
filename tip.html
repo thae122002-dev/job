@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+
+<body class="bg-success">
+
+    <div class="container bg-white p-2 mt-5 mb-3 rounded-3 shadow" style="width:25%;">
+        <form action="/action_page.php">
+            <h1 class="text-center mt-2">Tip Calculator &#128176</h1>
+            <div class=" p-2 ">
+                <label for="bill" class="form-label">Bill Amount($)</label>
+                <input type="number" class="form-control" id="bill" placeholder="Enter bill amount">
+            </div>
+            <div class=" p-2">
+                <label for="tip" class="form-label">Tip(%) </label>
+                <input type="number" class="form-control" id="tip" placeholder="Enter tip %">
+            </div>
+            <div class="  p-2">
+                <label for="people" class="form-label">People</label>
+                <input type="number" class="form-control" id="people" placeholder="How many people" ?>
+            </div>
+
+            <div class="d-grid p-2 ">
+                <button type="button" class="btn btn-warning mt-3 mb-3" onclick="calculateTip()">Calculate </button>
+            </div>
+            <div class=" card p-3  mb-1 ">
+                <p class="mb-1"><b>Tip : </b><span id="tt">-</span></p>
+                <p class="mb-1"><b>Total:</b><span id="total">-</span>
+                </p>
+                <p class="mb-0"><b>Per Person :</b><span id="pp">-</span>
+                </p>
+
+            </div>
+    </div>
+    </form>
+    </div>
+    <script src="tip.js"></script>
+</body>
+
+</html>
